@@ -1,0 +1,4 @@
+# TODO
+- eMMC support
+- uf2 version check
+- Option to LED turns yellow instead of triple beep (qCFW only). Always reset when going back to ofw

@@ -4,6 +4,5 @@
 - Option to LED turns yellow instead of triple beep (qCFW only). Always reset when going back to ofw
 - Support LITE mode on 4.84 DEX HFW
 - Reinstall HFW only ONCE then try again
-- Reset request_os_bank_indicator
+- Reset request_os_bank_indicator (qCFW installer)
 - PS2 fan control lv1 patches
-- Pico CRLF

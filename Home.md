@@ -6,3 +6,4 @@
 - Reinstall HFW only ONCE then try again
 - Reset request_os_bank_indicator (qCFW installer)
 - PS2 fan control lv1 patches
+- No longer spoof ps2 bc flags in cobra

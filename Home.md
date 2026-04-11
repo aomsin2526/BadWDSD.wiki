@@ -8,4 +8,4 @@
 - PS2 fan control lv1 patches
 - No longer spoof ps2 bc flags in cobra
 - (Stagex) Always force HW_Init and better SLE disable code
-- qCFW tm fix strstr -> strncmp
+- qCFW tm fix strstr -> strncmp, remove ~/

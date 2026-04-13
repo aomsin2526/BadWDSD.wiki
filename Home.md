@@ -9,3 +9,11 @@
 - No longer spoof ps2 bc flags in cobra
 - (Stagex) Always force HW_Init and better SLE disable code
 - qCFW tm fix strstr -> strncmp, remove ~/
+
+# Cobra porting notes (intended for 4.93)
+- lv2 stage0 change for lite/load usb mode
+- lv2 peek/poke base address is not always 0x8000000
+- appldr hvcall hook
+- Disable .bak rename for cobra payload
+- ps3swu hook for nobd/bt
+- no more ps2 bc spoof

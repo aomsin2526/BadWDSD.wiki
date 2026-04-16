@@ -10,6 +10,7 @@
 - (Stagex) Always force HW_Init and better SLE disable code
 - qCFW tm fix strstr -> strncmp, remove ~/
 - powersw multiple times to fix 3000 problem
+- remove rxFn from Uart_Init
 
 # Cobra porting notes (intended for 4.93)
 - lv2 stage0 change for lite/load usb mode

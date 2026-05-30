@@ -14,6 +14,7 @@
 - exit FSM every 5 boots (need new disable_erase_standby_bank_hash_and_disable_fsm patch!)
 - Set recovery mode flag (using request to be set by stagex) during qCFW install, unset if succeed.
 - Enter/exit FSM through syscon eeprom toggle
+- Detect true dex from eid, don't spoof tid and block pup install if true dex
 
 # Cobra porting notes (intended for 4.93)
 - lv2 stage0 change for lite/load usb mode

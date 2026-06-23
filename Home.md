@@ -15,7 +15,7 @@
 - Set recovery mode flag (using request to be set by stagex) during qCFW install, unset if succeed.
 - Enter/exit FSM through syscon eeprom toggle
 - Detect true dex from eid, don't spoof tid and block pup install if true dex
-- Do something about 0xf31000 bug, now Stagex_aux.bin is limited to 64KiB (0x10000)
+- Do something about installer 0xf31000 bug, now Stagex_aux.bin is limited to 64KiB (0x10000) until this bug is fixed
 
 # Cobra porting notes (intended for 4.93)
 - lv2 stage0 change for lite/load usb mode

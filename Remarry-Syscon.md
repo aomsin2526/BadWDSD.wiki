@@ -97,4 +97,5 @@ Then ambulance beep and shutdown by itself
 - Send syscon command: **w 48c02 5**
 - Send syscon command: **w 48cf0 ff**
 
-After next boot your console should be fully functional at this point
+Then install firmware normally
+After this your console should be fully functional

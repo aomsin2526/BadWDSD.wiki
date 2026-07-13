@@ -48,12 +48,14 @@ erasing core os in standby bank skipped.
 
 Then ambulance beep and shutdown by itself
 
+It is fine if 5, 6, 7, 8 is not skipped
+
 **5. Switch to normal firmware**
 - Send syscon command: **w 48c24 0**
 
 **6. Enter FSM**
 - Send syscon command: **w f05 1**
-- Turn on your console once to apply, then shutdown
+- Turn on your console once to apply, then shutdown by hand after a while if it doesn't shutdown by itself
 
 **7. Switch to jig firmware**
 - Send syscon command: **w 48c24 ff**
@@ -93,12 +95,12 @@ If you get **request_loading_spu_module failed** then you didn't enter FSM prope
 
 **11. Exit FSM**
 - Send syscon command: **w f05 0**
-- Turn on your console once to apply, then shutdown
+- Turn on your console once to apply, then shutdown by hand after a while if it doesn't shutdown by itself
 
 **12. Disable logging (Optional)**
 - Send syscon command: **w 48c02 5**
 - Send syscon command: **w 48cf0 ff**
 
-Turn on your console then install firmware normally
+Turn on your console, enter safe mode then install firmware normally
 
 After this your console should be fully functional

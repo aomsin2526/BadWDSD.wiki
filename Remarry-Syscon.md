@@ -46,16 +46,38 @@ erasing core os in standby bank...
 erasing core os in standby bank skipped.
 </pre>
 
-Then ambulance beep and shutdown by itself
+Or
 
-It is fine if 5, 6, 7, 8 is not skipped
+<pre>
+booting ss_init.fself...
+ss sdk-4.4.6
+ss build date:	Thu Jun 20 00:50:07 JST 2013
+ss revision:	5083 
+sys revision:	49871 
+[INFO]: sc_init START
+[INFO]: 1...o
+[INFO]: 2 skip
+[INFO]: 3...o
+[INFO]: 4.0.1...o    4.0.2...o    4.0.3...o    4.0.4...o
+[INFO]: 4.1.1...o    4.1.2...o    4.1.3...o    4.1.4...o
+[INFO]: pre5...o
+[INFO]: 5...o
+[INFO]: 6...o
+[INFO]: 7...o
+[INFO]: 8...o (status 0x31)
+[INFO]: sc_init SUCCESS
+erasing core os in standby bank...
+erasing core os in standby bank skipped.
+</pre>
+
+Then ambulance beep and shutdown by itself
 
 **5. Switch to normal firmware**
 - Send syscon command: **w 48c24 0**
 
 **6. Enter FSM**
 - Send syscon command: **w f05 1**
-- Turn on your console once to apply, then shutdown by hand after a while if it doesn't shutdown by itself
+- Turn on your console once to apply, then shutdown manually after a while if it doesn't shutdown by itself
 
 **7. Switch to jig firmware**
 - Send syscon command: **w 48c24 ff**
@@ -95,7 +117,7 @@ If you get **request_loading_spu_module failed** then you didn't enter FSM prope
 
 **11. Exit FSM**
 - Send syscon command: **w f05 0**
-- Turn on your console once to apply, then shutdown by hand after a while if it doesn't shutdown by itself
+- Turn on your console once to apply, then shutdown manually after a while if it doesn't shutdown by itself
 
 **12. Disable logging (Optional)**
 - Send syscon command: **w 48c02 5**

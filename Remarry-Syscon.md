@@ -83,6 +83,8 @@ erasing core os in standby bank skipped.
 
 Then ambulance beep and shutdown by itself
 
+If you get **request_loading_spu_module failed** then you didn't enter FSM properly.
+
 **9. Disable remarry flag**
 - Send syscon command: **w 48c07 ff**
 

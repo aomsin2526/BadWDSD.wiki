@@ -46,7 +46,7 @@ erasing core os in standby bank...
 erasing core os in standby bank skipped.
 </pre>
 
-Or
+or
 
 <pre>
 booting ss_init.fself...

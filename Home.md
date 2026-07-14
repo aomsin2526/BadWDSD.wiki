@@ -16,6 +16,7 @@
 - Enter/exit FSM through syscon eeprom toggle
 - Detect true dex from eid, don't spoof tid and block pup install if true dex
 - Do something about installer 0xf31000 bug, now Stagex_aux.bin is limited to 64KiB (0x10000) until this bug is fixed
+- Change max CoreOS.bin size to 0x6FFFF0 (for NAND/eMMC!!)
 
 # Cobra porting notes (intended for 4.93)
 - lv2 stage0 change for lite/load usb mode

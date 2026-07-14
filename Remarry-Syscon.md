@@ -123,6 +123,6 @@ If you get **request_loading_spu_module failed** then you didn't enter FSM prope
 - Send syscon command: **w 48c02 5**
 - Send syscon command: **w 48cf0 ff**
 
-Turn on your console, enter safe mode then install firmware normally **twice**
+Turn on your console, enter safe mode then install firmware normally **TWICE in a row**
 
 After this your console should be fully functional

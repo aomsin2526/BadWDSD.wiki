@@ -20,6 +20,7 @@
 - When switch bank request on emmc, also store CoreOS size and crc32 on sc eeprom of both bank, and handled by stagexldr.
 - Erase and write emmc should be blocked when lv1 is running
 - crc32 can be 0
+- During emmc access, eieio before and after cmd!
 
 # Cobra porting notes (intended for 4.93)
 - lv2 stage0 change for lite/load usb mode

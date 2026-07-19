@@ -18,6 +18,7 @@
 - Do something about installer 0xf31000 bug, now Stagex_aux.bin is limited to 64KiB (0x10000) until this bug is fixed
 - Change max CoreOS.bin size to 0x6FFFF0 (for NAND/eMMC!!) in installer!!!
 - When switch bank request on emmc, also store CoreOS size and crc32 on sc eeprom of both bank, and handled by stagexldr.
+- Erase and write emmc should be blocked when lv1 is running
 
 # Cobra porting notes (intended for 4.93)
 - lv2 stage0 change for lite/load usb mode

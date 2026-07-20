@@ -40,6 +40,7 @@
 - 0x3004 = fsm_counter
 - 0x3005 = fsm_toggle_flag
 - 0x3006 = stagex_debug_flag
+- 0x3007 = flash_type
 - 0x3020 - 0x303f = ata_data_key
 - 0x3040 - 0x305f = ata_tweak_key
 - 0x3060 - 0x307f = encdec_data_key

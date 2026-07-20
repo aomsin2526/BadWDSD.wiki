@@ -21,6 +21,7 @@
 - Erase and write emmc should be blocked when lv1 is running
 - crc32 can be 0
 - During emmc access, eieio before and after cmd!
+- is_emmc, use sc eeprom value instead, set by modchip
 
 # Cobra porting notes (intended for 4.93)
 - lv2 stage0 change for lite/load usb mode

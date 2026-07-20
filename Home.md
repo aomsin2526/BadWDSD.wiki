@@ -31,3 +31,16 @@
 - Disable .bak rename for cobra payload
 - ps3swu hook for nobd/bt
 - no more ps2 bc spoof
+
+# SC EEPROM
+- 0x3000 = qcfw_lite_flag
+- 0x3001 = shadow_os_bank_indicator
+- 0x3002 = request_os_bank_indicator
+- 0x3003 = hdd_key_dumper_flag
+- 0x3004 = fsm_counter
+- 0x3005 = fsm_toggle_flag
+- 0x3006 = stagex_debug_flag
+- 0x3020 - 0x303f = ata_data_key
+- 0x3040 - 0x305f = ata_tweak_key
+- 0x3060 - 0x307f = encdec_data_key
+- 0x3080 - 0x309f = encdec_tweak_key

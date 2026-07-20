@@ -22,6 +22,7 @@
 - crc32 can be 0
 - During emmc access, eieio before and after cmd!
 - is_emmc, use sc eeprom value instead, set by modchip
+- In qCFW installer, no longer buf = malloc(burst_size) anymore. Use buf[sector_size] instead.
 
 # Cobra porting notes (intended for 4.93)
 - lv2 stage0 change for lite/load usb mode

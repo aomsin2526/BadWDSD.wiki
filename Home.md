@@ -23,6 +23,7 @@
 - During emmc access, eieio before and after cmd!
 - is_emmc, use sc eeprom value instead, set by modchip
 - In qCFW installer, no longer buf = malloc(burst_size) anymore. Use buf[sector_size] instead.
+- No more disable cobra/syscalls
 
 # Cobra porting notes (intended for 4.93)
 - lv2 stage0 change for lite/load usb mode
@@ -31,7 +32,6 @@
 - Disable .bak rename for cobra payload
 - ps3swu hook for nobd/bt
 - no more ps2 bc spoof
-- No more disable cobra/syscalls
 
 # SC EEPROM
 - 0x3000 = qcfw_lite_flag

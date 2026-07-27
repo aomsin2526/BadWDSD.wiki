@@ -31,6 +31,7 @@
 - Disable .bak rename for cobra payload
 - ps3swu hook for nobd/bt
 - no more ps2 bc spoof
+- No more disable cobra/syscalls
 
 # SC EEPROM
 - 0x3000 = qcfw_lite_flag

@@ -24,6 +24,7 @@
 - is_emmc, use sc eeprom value instead, set by modchip
 - In qCFW installer, no longer buf = malloc(burst_size) anymore. Use buf[sector_size] instead.
 - No more disable cobra/syscalls
+- Remove useless section in readme
 
 # Cobra porting notes (intended for 4.93)
 - lv2 stage0 change for lite/load usb mode

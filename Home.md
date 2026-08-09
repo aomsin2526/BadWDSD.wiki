@@ -27,6 +27,7 @@
 - Remove useless section in readme
 - NoBD patch toggle in xmb
 - Choose stagex/aux offset with 0x10000 or 0x20000 alignment next time
+- Move stagex to elsewhere (NOR), Adjust .crc32 file size to break old installer, keep old modchip working
 
 # Cobra porting notes (intended for 4.93)
 - lv2 stage0 change for lite/load usb mode

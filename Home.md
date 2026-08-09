@@ -26,6 +26,7 @@
 - No more disable cobra/syscalls
 - Remove useless section in readme
 - NoBD patch toggle in xmb
+- Choose stagex/aux offset with 0x10000 alignment next time
 
 # Cobra porting notes (intended for 4.93)
 - lv2 stage0 change for lite/load usb mode

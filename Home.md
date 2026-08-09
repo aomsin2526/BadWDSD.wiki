@@ -3,7 +3,7 @@
 - Remove useless section in readme
 - NoBD patch toggle in xmb
 - Choose stagex/aux offset with 0x20000 alignment next time (NOR) (sector size)
-- Move stagex to elsewhere (NOR), Adjust .crc32 file size to break old installer, keep old modchip working
+- Move stagex to elsewhere (NOR), Adjust .crc32 file size to break old installer, keep old modchip working (modchip v2)
 - Stagex.bin -> 0xF21000 (48KiB)
 - Stagex_aux.bin -> 0xF30000 (64KiB)
 

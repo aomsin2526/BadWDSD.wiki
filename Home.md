@@ -17,7 +17,7 @@
 # SC EEPROM
 - 0x3000 = qcfw_lite_flag
 - 0x3001 = shadow_os_bank_indicator (0x1 = ros0, 0x2 = ros1, 0xff = Stagex never run)
-- 0x3002 = request_os_bank_indicator (0x1 = ros0, 0x2 = ros1, 0x3 = emmc force ros0, 0x4 = emmc force ros1) When forced crc32 of that slot must be set to 0xb58dfaef (ros0), 0xe98a221e (ros1). Will reset to 0xffffffff after apply
+- 0x3002 = request_os_bank_indicator (0x1 = ros0, 0x2 = ros1, 0x3 = emmc force ros0, 0x4 = emmc force ros1) When forced crc32 of that slot must be set to 0xb58dfaef (ros0), 0xe98a221e (ros1). Will reset to 0xffffffff after apply. Don't implement in .uf2 yet until necessary.
 - 0x3003 = hdd_key_dumper_flag
 - 0x3004 = fsm_counter
 - 0x3005 = fsm_toggle_flag

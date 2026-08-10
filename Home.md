@@ -17,7 +17,7 @@
 # SC EEPROM
 - 0x3000 = qcfw_lite_flag
 - 0x3001 = shadow_os_bank_indicator (0x1 = ros0, 0x2 = ros1, 0xff = Stagex never run)
-- 0x3002 = request_os_bank_indicator (0x1 = ros0, 0x2 = ros1)
+- 0x3002 = request_os_bank_indicator (0x1 = ros0, 0x2 = ros1, 0x3 = emmc force ros0, 0x4 = emmc force ros1) When forced crc32 of that slot must set to 0xb58dfaef
 - 0x3003 = hdd_key_dumper_flag
 - 0x3004 = fsm_counter
 - 0x3005 = fsm_toggle_flag

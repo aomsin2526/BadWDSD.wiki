@@ -9,6 +9,7 @@
 - Dump nor/emmc option, option to copy encrypted lv0ldr to elsewhere on emmc
 - Stagex.bin -> 0xA1000 (60KiB) (emmc)
 - Stagex_aux.bin -> 0xB0000 (64KiB) (emmc)
+- Can SYSROM be read on emmc?
 
 # Cobra porting notes (intended for 4.93)
 - lv2 stage0 change for lite/load usb mode

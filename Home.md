@@ -11,6 +11,7 @@
 - Stagex_aux.bin -> 0xB0000 (64KiB) (emmc)
 - Can SYSROM be read on emmc?
 - Downgrade limit remove?
+- Add dump flash to hen xai plugin
 
 # Cobra porting notes (intended for 4.93)
 - lv2 stage0 change for lite/load usb mode

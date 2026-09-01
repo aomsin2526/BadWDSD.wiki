@@ -1,18 +1,13 @@
 # TODO
-- eMMC support
 - Remove useless section in readme
-- NoBD patch toggle in xmb
-- Choose stagex/aux offset with 0x20000 alignment next time (NOR) (sector size)
-- Move stagex to elsewhere (NOR), Adjust .crc32 file size to break old installer, keep old modchip working (modchip v2)
-- Stagex.bin -> 0xF21000 (60KiB) (nor)
-- Stagex_aux.bin -> 0xF30000 (64KiB) (nor)
-- Dump nor/emmc option, option to copy encrypted lv0ldr to elsewhere on emmc
-- Stagex.bin -> 0xA1000 (60KiB) (emmc)
-- Stagex_aux.bin -> 0xB0000 (64KiB) (emmc)
-- Can SYSROM be read on emmc?
-- Downgrade limit remove?
-- Add dump flash to hen xai plugin
-- Dynamic allocated sc_puts_buf
+- Dump complete eMMC on qCFW (using lv1_exec to dump lv0ldr region)
+- NoBD patch toggle on xai
+
+# Changelog
+- eMMC support
+- more OtherOS++ patch (ACL/stor_access)
+- NoBD patch toggle
+- Downgrade to 3.60
 
 # Cobra porting notes (intended for 4.93)
 - lv2 stage0 change for lite/load usb mode

@@ -2,7 +2,7 @@
 - Remove useless section in readme
 - Dump complete eMMC on qCFW (using lv1_exec to dump lv0ldr region)
 - NoBD patch toggle on xai
-- Reset dex_spoof_flag on xai swapKernel
+- Reset dex_spoof_flag to 0x0 on xai swapKernel
 
 # Changelog
 - eMMC support

@@ -29,7 +29,7 @@
 - 0x3008 - 0x300b = ros0 crc32
 - 0x300c - 0x300f = ros1 crc32
 - 0x3010 = modchip_version
-- 0x3011 = nobd_toggle_flag
+- 0x3011 = nobd_toggle_flag (0x1 = qcfw only, 0x2 = always on)
 - 0x3012 = dex_spoof_flag (0x1 = force disable)
 - 0x3020 - 0x303f = ata_data_key
 - 0x3040 - 0x305f = ata_tweak_key

@@ -45,3 +45,4 @@
 - 0x30bc - 0x30bf = stagex_aux_crc32 bak
 - 0x30c0 - 0x30c3 = ros0 crc32 bak
 - 0x30c4 - 0x30c7 = ros1 crc32 bak
+- 0x30c8 - 0x30cb = lv0ldr region crc32

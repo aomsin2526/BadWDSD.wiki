@@ -3,6 +3,7 @@
 - Dump complete eMMC on qCFW (using lv1_exec to dump lv0ldr region)
 - NoBD patch toggle on xai
 - Reset dex_spoof_flag to 0x0 on xai swapKernel
+- Implement get_pc with mflr only, Check pc range on stagex
 
 # Changelog
 - eMMC support

@@ -21,19 +21,18 @@ Download qcfw jig zip, then write following files into flash at these offset:
 - **CoreOS.bin = 0x0C0020**
 - **CoreOS_2.bin = 0x7C0010**
 
+Then apply syscon command from **qcfw_sc_eeprom.txt**
+
 # Remarry
 
 **1. Enable logging (Optional)**
 - Send syscon command: **w 48c02 2**
 - Send syscon command: **w 48cf0 3**
 
-**2. Enable remarry flag**
-- Send syscon command: **w 48c07 0**
-
-**3. Switch to jig firmware**
+**2. Switch to jig firmware**
 - Send syscon command: **w f02 1**
 
-**4. Remarry (first stage)**
+**3. Remarry (first stage)**
 - Turn on your console
 - You should see this on your SB UART:
 
@@ -82,7 +81,7 @@ erasing core os in standby bank skipped.
 
 Then ambulance beep and shutdown by itself
 
-**5. Remarry (second stage)**
+**4. Remarry (second stage)**
 - Turn on your console again
 - You should see this on your SB UART:
 
@@ -107,17 +106,14 @@ erasing core os in standby bank skipped.
 
 Then ambulance beep and shutdown by itself
 
-**6. Disable remarry flag**
-- Send syscon command: **w 48c07 ff**
-
-**7. Switch to normal firmware**
+**5. Switch to normal firmware**
 - Send syscon command: **w f02 2**
 
-**8. Exit FSM**
+**6. Exit FSM**
 - Send syscon command: **w f05 0**
 - Turn on your console once to apply, then shutdown manually after a while if it doesn't shutdown by itself
 
-**9. Disable logging (Optional)**
+**7. Disable logging (Optional)**
 - Send syscon command: **w 48c02 5**
 - Send syscon command: **w 48cf0 ff**
 

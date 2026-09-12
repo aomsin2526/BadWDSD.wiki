@@ -3,6 +3,8 @@ When **LITE** pin is active, it will temporary patch the console to qCFW using d
 
 This payload will bypass update loop on NoBD/NoBT consoles.
 
+If you're already on qCFW, this pin will just load cobra from USB.
+
 However, it only worked when Stagex is already installed to flash and base firmware is **4.93**
 
 This means hardware flasher is required for first installation.

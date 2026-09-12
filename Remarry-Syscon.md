@@ -1,3 +1,5 @@
+# Guide updated for eMMC
+
 # Requirements
 - Hardware flasher
 - SC UART (Through modchip)
@@ -5,11 +7,19 @@
 
 # Hardware flashing
 
-Download qcfw jig zip, then write following files into NOR flash at these offset:
-- **Stagex.bin = 0x31000**
-- **Stagex_aux.bin = 0xF21000**
+Download qcfw jig zip, then write following files into flash at these offset:
+
+**NOR**
+- **Stagex.bin = 0xF21000**
+- **Stagex_aux.bin = 0xF30000**
 - **CoreOS.bin = 0x0C0000**
 - **CoreOS_2.bin = 0x7C0000**
+
+**eMMC**
+- **Stagex.bin = 0xA1000**
+- **Stagex_aux.bin = 0xB0000**
+- **CoreOS.bin = 0x0C0020**
+- **CoreOS_2.bin = 0x7C0010**
 
 # Remarry
 
@@ -21,7 +31,7 @@ Download qcfw jig zip, then write following files into NOR flash at these offset
 - Send syscon command: **w 48c07 0**
 
 **3. Switch to jig firmware**
-- Send syscon command: **w 48c24 ff**
+- Send syscon command: **w f02 1**
 
 **4. Remarry (first stage)**
 - Turn on your console
@@ -72,18 +82,8 @@ erasing core os in standby bank skipped.
 
 Then ambulance beep and shutdown by itself
 
-**5. Switch to normal firmware**
-- Send syscon command: **w 48c24 0**
-
-**6. Enter FSM**
-- Send syscon command: **w f05 1**
-- Turn on your console once to apply, then shutdown manually after a while if it doesn't shutdown by itself
-
-**7. Switch to jig firmware**
-- Send syscon command: **w 48c24 ff**
-
-**8. Remarry (second stage)**
-- Turn on your console
+**5. Remarry (second stage)**
+- Turn on your console again
 - You should see this on your SB UART:
 
 <pre>
@@ -107,19 +107,17 @@ erasing core os in standby bank skipped.
 
 Then ambulance beep and shutdown by itself
 
-If you get **request_loading_spu_module failed** then you didn't enter FSM properly.
-
-**9. Disable remarry flag**
+**6. Disable remarry flag**
 - Send syscon command: **w 48c07 ff**
 
-**10. Switch to normal firmware**
-- Send syscon command: **w 48c24 0**
+**7. Switch to normal firmware**
+- Send syscon command: **w f02 2**
 
-**11. Exit FSM**
+**8. Exit FSM**
 - Send syscon command: **w f05 0**
 - Turn on your console once to apply, then shutdown manually after a while if it doesn't shutdown by itself
 
-**12. Disable logging (Optional)**
+**9. Disable logging (Optional)**
 - Send syscon command: **w 48c02 5**
 - Send syscon command: **w 48cf0 ff**
 

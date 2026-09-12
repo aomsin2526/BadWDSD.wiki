@@ -81,6 +81,8 @@ erasing core os in standby bank skipped.
 
 Then ambulance beep and shutdown by itself
 
+It can be different from above, but as long as next step is exact match it is ok.
+
 **4. Remarry (second stage)**
 - Turn on your console again
 - You should see this on your SB UART:

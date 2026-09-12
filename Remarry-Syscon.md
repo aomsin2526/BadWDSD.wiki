@@ -1,5 +1,3 @@
-# Guide updated for eMMC
-
 # Requirements
 - Hardware flasher
 - SC UART (Through modchip)

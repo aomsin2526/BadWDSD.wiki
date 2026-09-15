@@ -1,5 +1,5 @@
 # What is LITE mode
-When **LITE** pin is active, it will temporary patch the console to qCFW via diff file to allow loading of Cobra payload.
+When **LITE** pin is active, it will temporary patch the console to qCFW via diff file to allow loading of Cobra payload from USB.
 
 This payload will bypass update loop on NoBD/NoBT consoles.
 

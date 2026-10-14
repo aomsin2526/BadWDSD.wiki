@@ -1,15 +1,5 @@
-# TODO
-- Remove useless section in readme
-- Dump complete eMMC on qCFW (using lv1_exec to dump lv0ldr region)
-- NoBD patch toggle on xai
-- Reset dex_spoof_flag to 0x0 on xai swapKernel
-- Implement get_pc with mflr only, Check pc range on stagex
-
 # Changelog
-- eMMC support
-- more OtherOS++ patch (ACL/stor_access)
-- NoBD patch toggle
-- Downgrade to 3.60
+- Fix enter safe mode regression on NOR + SB UART
 
 # Cobra porting notes (intended for 4.93)
 - lv2 stage0 change for lite/load usb mode

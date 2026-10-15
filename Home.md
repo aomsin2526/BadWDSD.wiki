@@ -1,6 +1,9 @@
 # Changelog
 - Fix enter safe mode regression on NOR + SB UART
 
+# Stagex notes
+- When running directly on NOR, function alignment must be 8 because of data embedded inside HW_Init()
+
 # Cobra porting notes (intended for 4.93)
 - lv2 stage0 change for lite/load usb mode
 - lv2 peek/poke base address is not always 0x8000000

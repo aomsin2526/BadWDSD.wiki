@@ -1,5 +1,6 @@
 # TODO
 - Implement SB mode on pico, forward everything from usb to SB. with 576000 baud if possible
+- Remove old Stagexldr_emmc_rescue code, implement new one with pc software side as hw flasher
 
 # Changelog
 - Fix enter safe mode regression on NOR + SB UART

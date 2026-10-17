@@ -1,3 +1,6 @@
+# TODO
+- Implement SB mode on pico, forward everything from usb to SB. with 576000 baud if possible
+
 # Changelog
 - Fix enter safe mode regression on NOR + SB UART
 

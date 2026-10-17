@@ -4,6 +4,7 @@
 - Remove old Stagexldr_emmc_rescue code, implement new one with pc software side as hw flasher, share code as Stagexldr but with macro RESCUE_ENABLED
 - Core0_Thread_x32_Stage0_emmc_on_nor -> Core0_Thread_x32_Stage0_nor_stagexldr
 - Beware of USB CDC baud setting
+- Stagexldr_critical_nor.c
 
 # Changelog
 - Fix enter safe mode regression on NOR + SB UART

@@ -5,6 +5,7 @@
 - Core0_Thread_x32_Stage0_emmc_on_nor -> Core0_Thread_x32_Stage0_nor_stagexldr
 - Beware of USB CDC baud setting
 - Stagexldr_critical_nor.c
+- qcfw_rescue.crc32, contains CoreOS_2.bin crc
 
 # Changelog
 - Fix enter safe mode regression on NOR + SB UART

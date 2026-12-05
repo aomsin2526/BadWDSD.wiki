@@ -6,7 +6,7 @@
 - Beware of USB CDC baud setting
 - Stagexldr_critical_nor.c
 - qcfw_rescue.crc32, contains CoreOS_2.bin crc
-- Sb_TxWait for stagexldr
+- Sb_TxWait for stagexldr uploading
 
 # Changelog
 - Fix enter safe mode regression on NOR + SB UART

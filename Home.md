@@ -7,6 +7,7 @@
 - Stagexldr_critical_nor.c
 - qcfw_rescue.crc32, contains CoreOS_2.bin crc
 - Sb_TxWait before stagexldr upload
+- Dump hdd key automatically if not dumped yet
 
 # Changelog
 - Fix enter safe mode regression on NOR + SB UART
